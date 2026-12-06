@@ -1,0 +1,23 @@
+[project]
+name = "nfsde"
+version = "0.1.0"
+description = "Neural Fractional Stochastic Differential Equations (NeurIPS 2026): Caputo FSDE solver with a discrete adjoint, and the experiments of the paper"
+license = { text = "MIT" }
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.5.0",
+    "matplotlib",
+    "numpy",
+    "pandas>=2.3.3",
+    "scipy>=1.15.3",
+    "sympy>=1.13.1",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu121"
+url = "https://download.pytorch.org/whl/cu121"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu121" }

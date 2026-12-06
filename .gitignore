@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+_outputs/
+option/data/
+option/results/
+covid19/data/
